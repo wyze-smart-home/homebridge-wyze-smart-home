@@ -51,10 +51,17 @@ body:
       required: true
 
   - type: textarea
+    id: steps
+    attributes:
+      label: Camera troubleshooter results (optional)
+      description: Only if a newer camera test page gave you step-by-step results for one camera. Paste them here. Leave it empty otherwise.
+      render: text
+
+  - type: textarea
     id: logs
     attributes:
       label: Logs
-      description: The Homebridge log around the time of the problem. Set the plugin's Log Level to debug if the info log shows nothing.
+      description: The Homebridge log around the time of the problem. Set the plugin's Log Level to debug if the info log shows nothing. If the camera test page gave you a log file for one camera, drag it into this box.
       render: text
 
   - type: textarea
